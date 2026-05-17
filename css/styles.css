@@ -1,0 +1,467 @@
+body {
+    background-color: #B3E5FC;
+}
+
+header {
+    margin-left: 55px;
+    color: #0966d8;
+    text-align: center;
+    text-decoration: none;
+}
+
+.mobile-nav a {
+    color: #0966d8;
+    font-family: 'Francois One', sans-serif;
+    text-align: center;
+    font-size: 2em;
+    font-weight: bolder;
+    text-decoration: none;
+    padding: 3%;
+    display: block;
+}
+
+.mobile-nav a.menu-icon {
+    display: block;
+    right: 1rem;
+    top: 1rem;
+    position: absolute;
+}
+
+nav {
+    padding: 1%;
+    margin-bottom: 1%;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    font-size: 2.5em;
+}
+
+nav li a {
+    display: block;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0966d8;
+    text-align: center;
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+    padding-right: 1em;
+    padding-left: 1em;
+    text-decoration: none;
+}
+
+.intro,
+.annual,
+.checkup1,
+.checkup2,
+.about-mobile,
+.announcement-mobile,
+.opening-mobile,
+.about-b-mobile,
+.interest {
+    margin-left: 45px;
+    gap: 30px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 30px;
+}
+
+.intro section,
+.annual section,
+.checkup1 section,
+.checkup2 section,
+.about-mobile section,
+.staff section,
+.announcement-mobile section,
+.opening-mobile section,
+.form {
+    background-color: #f2f2f2;
+    padding: 30px;
+}
+
+.home-img{
+    margin-left: 95px;
+    gap: 30px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 30px;
+}
+
+.home-lap {
+    margin-left: 155px;
+    gap: 30px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 30px;
+}
+
+.about {
+    display: grid;
+    text-align: center;
+    grid-template-columns: auto;
+    padding: 2%;
+}
+
+.about-b {
+    display: grid;
+    grid-template-columns: auto;
+    padding: 2%;
+}
+
+.about section,
+.about-b section,
+.about-b-mobile {
+    background-color: #f2f2f2;
+    padding: 30px;
+}
+
+.hero {
+    display: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-img {
+    display: none;
+}
+
+.questions {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.home-img-mobile {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.button {
+    background-color: #B3E5FC;
+    padding: 2%;
+    margin: 0 auto;
+    width: 70%;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.button a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #0966d8;
+}
+
+.round {
+    border-radius: 8px;
+}
+
+.home,
+.home-tab {
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.tablet-desktop,
+#menu-links {
+    display: none;
+}
+
+/* Mobile Viewport */
+@media screen and (min-height: 1990px) {
+
+    .logo-mobile,
+    .announcements-mobile,
+    .opening-mobile,
+    .about-mobile,
+    .about-b-mobile {
+        display: block;
+    }
+
+    .tablet-desktop,
+    .annual,
+    .checkup1,
+    .checkup2,
+    .about,
+    .about-b,
+    .button,
+    .benedict,
+    .logo a,
+    .home-lap,
+    #our {
+        display: none;
+    }
+
+    .logo-mobile a {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bolder;
+        font-size: 1.5em;
+        text-decoration: none;
+        color: #0966d8;
+    }
+
+    .mobile-nav a {
+        color: #0966d8;
+        font-family: 'Francois One', sans-serif;
+        text-align: center;
+        font-size: 2em;
+        text-decoration: none;
+        padding: 3%;
+        display: block;
+    }
+
+    .mobile-nav a.menu-icon {
+        display: block;
+        right: 1rem;
+        top: 1rem;
+    }
+
+    .call {
+        text-align: center;
+    }
+
+    .tel-link {
+        background-color: #B3E5FC;
+        padding: 2%;
+        margin: 0 auto;
+        width: 80%;
+        text-align: center;
+        border-radius: 15px;
+    }
+
+    .tel-link a {
+        color: #0966d8;
+        text-decoration: none;
+        font-weight: bolder;
+        font-size: 2.75em;
+        display: block;
+    }
+}
+
+/* Tablet Viewport */
+@media screen and (max-height:2000px) {
+
+    .tablet-desktop,
+    .hero,
+    .home-img,
+    .logo {
+        display: block;
+    }
+
+    .logo a {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bolder;
+        font-size: 2em;
+        text-decoration: none;
+        color: #0966d8;
+    }
+
+    #staff,
+    .staff,
+    .mobile,
+    .home-lap,
+    .announcement-mobile,
+    .opening-mobile,
+    .logo-mobile,
+    .staff,
+    .mobile-nav a,
+    .mobile-nav,
+    .about-mobile,
+    .about-b-mobile,
+    .interest,
+    .call {
+        display: none;
+    }
+}
+
+/* Laptop L Viewport*/
+@media screen and (max-height: 1200px) {
+    
+    .tablet-desktop,
+    .home-lap,
+    .hero,
+    .logo,
+    #staff {
+        display: block;
+    }
+
+    .logo a {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bolder;
+        font-size: 2em;
+        text-decoration: none;
+        color: #0966d8;
+    }
+
+    .staff {
+        margin-left: 5px;
+        gap: 30px;
+        display: grid;
+        text-align: center;
+        grid-template-columns: auto auto auto;
+        padding: 60px;
+    }
+
+    .staff section {
+        background-color: #fff;
+        padding: 30px;
+    }
+
+    .mobile,
+    .home-img,
+    .announcement-mobile,
+    .opening-mobile,
+    .logo-mobile .mobile-nav a,
+    .mobile-nav,
+    .about-mobile,
+    .about-b-mobile,
+    .interest,
+    .call {
+        display: none;
+    }
+}
+
+/* Laptop Viewport */
+@media screen and (max-width: 1100px) {
+
+    .staff,
+    #staff,
+    .home-lap {
+        display: none;
+    }
+
+    .home-img {
+        display: block;
+    }
+
+}
+
+/* Desktop Viewport */
+@media screen and (min-width: 2500px) {
+
+    .staff,
+    .tablet-desktop,
+    .hero,
+    .home-img,
+    .logo,
+    #staff {
+        display: block;
+    }
+
+    .logo a {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bolder;
+        font-size: 2em;
+        text-decoration: none;
+        color: #0966d8;
+    }
+
+    .staff {
+        margin-left: 45px;
+        gap: 30px;
+        display: grid;
+        grid-template-columns: auto auto auto;
+        padding: 60px;
+    }
+
+    .staff section {
+        background-color: #fff;
+        padding: 30px;
+    }
+
+    .mobile,
+    .home-lap,
+    .announcement-mobile,
+    .opening-mobile,
+    .logo-mobile .mobile-nav a,
+    .mobile-nav,
+    .about-mobile,
+    .about-b-mobile,
+    .interest,
+    .call {
+        display: none;
+    }
+}
+
+.importance {
+    border-radius: 8px;
+    display: block;
+    float: inline-end;
+    margin: 30px;
+}
+
+main {
+    clear: left;
+    background-color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+    padding: 2%;
+    font-size: 1em;
+}
+
+#note,
+#commit,
+#announcements,
+#opening,
+#article {
+    clear: left;
+    background-color: #f2f2f2;
+    padding: 1% 2%;
+}
+
+.commit {
+    text-align: center;
+}
+
+#contact,
+.submitted {
+    clear: left;
+    background-color: #f2f2f2;
+    padding: 1%;
+    font-size: 1.35em;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#appointment {
+    clear: left;
+    background-color: #f2f2f2;
+    padding: 1% 30%;
+    font-size: 1.35em;
+}
+
+#sign {
+    background-color: #fff;
+    padding: 1% 30%;
+}
+
+.ready {
+    text-align: center;
+}
+
+#interest {
+    padding: 1% 2%;
+}
+
+#intro,
+#staff,
+#about,
+#our,
+#book {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    color: #0966d8;
+}

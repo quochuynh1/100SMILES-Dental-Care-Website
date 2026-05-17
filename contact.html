@@ -1,0 +1,119 @@
+<!doctype htm>
+
+<html lang="en">
+
+<head>
+    <title>Contact Us- 100SMILES</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">
+            <h1 class="logo">100SMILES Dental Care
+        </a></h1>
+        <a href="index.html">
+            <h1 class="logo-mobile">100SMILES Dental Care
+        </a></h1>
+        <a href="about.html"></a>
+        <a href="articles.html"></a>
+        <a href="contact.html"></a>
+    </header>
+
+    <nav class="tablet-desktop">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <nav class="mobile-nav">
+        <div id="menu-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="articles.html">Articles</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <a class="menu-icon" onclick="hamburger()">
+            <div>&#9776;</div>
+        </a>
+    </nav>
+
+    <div class="questions">
+        <section>
+            <h2>Any Questions? Get in Touch Today!</h2>
+            <h3>Call us today at: <a href="tel:07 5000 5599"> (07) 5000 5599</a></h3>
+            <h3>Email us: <a href="mailto:admin@100smilesdentalcare.com.au"> admin@100smilesdentalcare.com.au</a></h3>
+            <h3>Visit us at: <a href="https://www.google.com/maps/?entry=wc"> 33 Fantail Street, Razole, Queensland</a></h3>
+        </section>
+    </div>
+
+    <div id="form" class="form">
+        <h2 class="book">Complete the form below to book an appointment with us today!</h2>
+        <form class="form-grid" name="myForm" action="submitted.html" onsubmit="return validateForm()">
+            <fieldset>
+                <legend>Customer Information</legend>
+                <label for="fname">First Name*:</label>
+                <input type="fname" name="fname" id="fname">
+
+                <label for="lname">Last Name*:</label>
+                <input type="lname" name="lname" id="lname">
+
+                <label for="email">Email*:</label>
+                <input type="email" name="email" id="email">
+
+                <label for="phone">Phone*: </label>
+                <input type="phone" id="phone" name="phone">
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+                <p>I would like to book in for:</p>
+                <label for="grpfit"><input type="checkbox" name="interest" id="grpfit" value="Checkup">Annual Dental
+                    Checkup</label>
+                <label for="prtrain"><input type="checkbox" name="interest" id="prtrain" value="Free">Free Dental
+                    Checkup</label>
+                <label for="nutr"><input type="checkbox" name="interest" id="nutr" value="Specialist">Specialist
+                    Appointment</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Referral Source</legend>
+                <label for="reference">How did you find us?</label>
+                <select name="reference" id="reference">
+                    <option value="ad">Advertisement</option>
+                    <option value="friend">Friend</option>
+                    <option value="google">Google</option>
+                    <option value="social">Social Media</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="questions">Questions? (Optional):</label>
+                <textarea id="questions" name="questions" rows="5" cols="35"></textarea>
+            </fieldset>
+
+            <input type="submit" id="submit" value="Submit" class="btn">
+        </form>
+
+    </div>
+    </div>
+
+    </main>
+
+    <div>
+        <footer>
+            <P>Copyright 2025. All Rights Reserved.</P>
+            <p>33 Fantail Street, Razole, Queensland</p>
+            <p>admin@100smilesdentalcare.com.au</p>
+            <p>Phone: 07 5000 5599</p>
+            <p>Fax: 07 4567 9999 </p>
+        </footer>
+    </div>
+    <script src="JavaScript/hamburger.js"></script>
+    <script src="JavaScript/form.js"></script>
+
+</body>
